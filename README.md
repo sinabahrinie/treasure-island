@@ -20,4 +20,4 @@ python main.py
 ```
 
 ## Author
-Sina Bahreini
+Sina Bahrinie
